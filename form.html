@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form action="post">
+        <div>
+            <label for="name">Enter your first name :- </label>
+            <input type="text" id="name" name="name" placeholder="Enter yourname">
+        </div>
+        <div>
+            <label for="name">Enter your last name :- </label>
+            <input type="text" id="name" name="name" placeholder="Enter yourname">
+        </div>
+
+        <div>
+            <label for="gender">choose your gender:- </label>
+            <input type="radio" id="male" name="gender">
+            <label for="text">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <lable for="text">female</lable>
+        </div>
+        <div>
+            <lable for="calander">enter you DOB:-</lable>
+            <input type="date" id="age" name="age">
+        </div>
+        <div>
+            <lable for="phone">Enter your number:- </lable>
+            <input type="phone" id="number" required>
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="text" id="email" required>
+        </div>
+        <div>
+            <label for="password">password</label>
+            <input type="password" id="" required>
+        </div>
+        <div>
+            <label for="text">Address:-</label>
+            <textarea id="address" name="address" rows="3" cols="30"></textarea>
+        </div>
+        <div>
+            <label for="city">Enter city Name:- </label>
+            <select id="disctrict" name="district" required>
+                <option value="">--Select district--</option>
+                <option value="Maharashtra">jaunpur</option>
+                <option value="Gujarat">allahabad</option>
+                <option value="Uttar Pradesh">Banaras</option>
+                <option value="Bihar">lucknow</option>
+                <option value="Tamil Nadu">pratap ghar</option>
+                <option value="Delhi">Azamghar</option>
+        </div>
+        <div>
+            <input type="checkbox" required> I agree to the Terms & Conditions
+        </div>
+        <div>
+            <input type="submit" value="Register required">
+            <input type="reset" value="Clear Form">
+        </div>
+    </form>
+</body>
+
+</html>
